@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Search, SlidersHorizontal, ArrowUpDown, Map, Shield, Brain, CreditCard, FileText, Headphones, Building, RotateCcw, ChevronRight, Home, Sparkles } from 'lucide-react';
+import { Search, SlidersHorizontal, ArrowUpDown, Map, Shield, CreditCard, FileText, Headphones, Building, RotateCcw, Home } from 'lucide-react';
 import { PropertyCard, FeatureCard, QuickActionCard } from '../components/PropertyCard';
 import { properties } from '../data/properties';
 import { localities } from '../data/localities';

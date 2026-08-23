@@ -4,7 +4,7 @@ import { ArrowLeft, Edit, Share2, Star, Shield, CheckCircle, ChevronRight, MapPi
 import { getUserById } from '../data/users';
 import { properties } from '../data/properties';
 import { getReviewsForUser } from '../data/localities';
-import { PropertyCard, TrustScore, MetricCard } from '../components/PropertyCard';
+import { PropertyCard, MetricCard } from '../components/PropertyCard';
 import { useApp } from '../context/AppContext';
 import { Avatar, Badge, Button, Modal } from '../components/ui';
 import { AppLayout } from '../components/Navigation';
@@ -23,7 +23,7 @@ const ProfileView: React.FC<{ userId: string; isOwn?: boolean }> = ({ userId, is
   const userProps = properties.filter(p => p.proprietorId === userId);
   const reviews = getReviewsForUser(userId);
   
-  const roleBadge = user.role === 'tenant' ? 'tenant' : user.role === 'proprietor' ? 'proprietor' : 'agent';
+  
   const roleLabel = user.role === 'tenant' ? 'Tenant' : user.role === 'proprietor' ? 'Proprietor' : user.role === 'agent' ? 'Verified Property Agent' : 'User';
 
   const tabs = user.role === 'tenant'

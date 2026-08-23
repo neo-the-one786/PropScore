@@ -1,6 +1,6 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Shield, Search, CreditCard, FileText, Star, Users, ArrowRight, User, Mail, Lock, EyeOff, ChevronDown } from 'lucide-react';
+import { Shield, Search, CreditCard, FileText, Star, Users, ArrowRight, User, Mail, Lock, ChevronDown } from 'lucide-react';
 import { Logo } from '../components/Logo';
 import { Button, Input } from '../components/ui';
 import { useApp } from '../context/AppContext';

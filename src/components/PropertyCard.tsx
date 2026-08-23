@@ -1,6 +1,6 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Heart, MapPin, Bed, Bath, Maximize, Shield } from 'lucide-react';
+import { Heart, Bed, Bath, Maximize, Shield } from 'lucide-react';
 import { type Property } from '../data/properties';
 import { useApp } from '../context/AppContext';
 import { Badge } from './ui';

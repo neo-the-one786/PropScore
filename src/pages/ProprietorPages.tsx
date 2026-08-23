@@ -7,7 +7,7 @@ import { properties } from '../data/properties';
 import { useApp } from '../context/AppContext';
 import { Avatar, Badge, Button } from '../components/ui';
 import { AppLayout } from '../components/Navigation';
-import { QuickActionCard } from '../components/PropertyCard';
+
 
 // ─── PROPRIETOR DASHBOARD ───
 export const ProprietorDashboard: React.FC = () => {

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
-import { Home, Search, MessageCircle, User, Send, ChevronDown, Bell, Menu, Heart, Settings, LogOut, PlusSquare, MoreVertical } from 'lucide-react';
+import { Home, Search, MessageCircle, User, ChevronDown, Bell, Menu, Heart, Settings, LogOut, PlusSquare, MoreVertical } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { Logo } from './Logo';
 import { Badge, BottomSheet, Avatar } from './ui';

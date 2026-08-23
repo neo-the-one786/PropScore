@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Search, SlidersHorizontal, Phone, FileText, AlertCircle, Building, Users } from 'lucide-react';
+import { Search, SlidersHorizontal, Phone, FileText, AlertCircle, Building } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { Avatar, Badge, Button } from '../components/ui';
 import { AppLayout } from '../components/Navigation';

@@ -4,7 +4,7 @@ import { ArrowLeft, Video, Phone, MoreVertical, Plus, Camera, Mic, Send, IndianR
 import { conversations, type Message } from '../data/messages';
 import { getUserById } from '../data/users';
 import { useApp } from '../context/AppContext';
-import { Avatar, Badge, Button, Modal } from '../components/ui';
+import { Avatar, Button, Modal } from '../components/ui';
 import { AppLayout } from '../components/Navigation';
 
 // ─── CHAT LIST ───
